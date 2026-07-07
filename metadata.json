@@ -1,0 +1,6 @@
+{
+  "name": "Secure Chat Room",
+  "description": "A private, text-only chat room featuring real-time local face detection for privacy verification and end-to-end encryption.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
